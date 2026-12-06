@@ -6,23 +6,23 @@ class Pile < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/multipile/pile-cli/releases/download/v0.2.3/pile-0.2.3-darwin-arm64.tar.gz"
-      sha256 "45e8b277f0dd638d747d6370139c6509db623466f59124bbfaa3bb9e3c35032a"
+      url "https://github.com/multipile/pile-cli/releases/download/v0.2.4/pile-0.2.4-darwin-arm64.tar.gz"
+      sha256 "fc307f23603941a2737d9e32a99533c010e0da9fe429092baffb6f4ea680da71"
     end
     on_intel do
-      url "https://github.com/multipile/pile-cli/releases/download/v0.2.3/pile-0.2.3-darwin-amd64.tar.gz"
-      sha256 "2db452597bb481659c3275b42a034262931f34c4ca3de526154e9f2bb287b6a0"
+      url "https://github.com/multipile/pile-cli/releases/download/v0.2.4/pile-0.2.4-darwin-amd64.tar.gz"
+      sha256 "cb9de02ef325e774962f028a018be1c8c84f85f77e9edb377758d91c47360baf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/multipile/pile-cli/releases/download/v0.2.3/pile-0.2.3-linux-arm64.tar.gz"
-      sha256 "ce6a8463b91ae5e10a54441b38a91815901b79a41f3cd72d6f75ae7d4b7e4c66"
+      url "https://github.com/multipile/pile-cli/releases/download/v0.2.4/pile-0.2.4-linux-arm64.tar.gz"
+      sha256 "b814e42d4fbef6e01b5ffdf3d8c634dc85ffb6d36ddf863aa43c1ee702fb128c"
     end
     on_intel do
-      url "https://github.com/multipile/pile-cli/releases/download/v0.2.3/pile-0.2.3-linux-amd64.tar.gz"
-      sha256 "38a0a6f51d3e5b15f3236e03500d2f3d786e1b498872555f9c6db5067b273a70"
+      url "https://github.com/multipile/pile-cli/releases/download/v0.2.4/pile-0.2.4-linux-amd64.tar.gz"
+      sha256 "73ae0b06aa848361a7ab772057d5c970bcf0db1bf8632dd14f3172a470441e74"
     end
   end
 
